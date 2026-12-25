@@ -1,4 +1,4 @@
-# Ahmed Traoui
+
 ### Embedded Systems & Low-Level Programming 
 
 Working at the intersection of software and hardware, with a focus on low-level programming, embedded systems and computer architecture.
